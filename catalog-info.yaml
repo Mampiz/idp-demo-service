@@ -1,0 +1,24 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: idp-demo-service
+  description: Scaffolded live from the portal.
+  annotations:
+    github.com/project-slug: Mampiz/idp-demo-service
+    backstage.io/source-location: url:https://github.com/Mampiz/idp-demo-service/
+    # Read by the webapp-status plugin to find the custom resource this
+    # component is running as.
+    platform.miportfolio.com/webapp: idp-apps/idp-demo-service
+  tags:
+    - go
+    - kubernetes
+    - scaffolded
+  links:
+    - url: https://github.com/Mampiz/idp-demo-service
+      title: Source
+      icon: github
+spec:
+  type: service
+  lifecycle: experimental
+  owner: group:default/guests
+  system: system:default/idp
